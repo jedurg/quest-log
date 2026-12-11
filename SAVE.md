@@ -1,0 +1,2 @@
+# My Last Save
+2026-12-11 I just started the boss fight for the first world. I'm creating the first files: README, index, SAVE.
